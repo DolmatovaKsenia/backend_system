@@ -1,0 +1,318 @@
+eventaction;triggernames;activemobileflag;activewebflag;property_key;property_value
+SberPrime Main Show;ServicePackages;1;1;-;-
+ServicePackages favorKitListFlow favorKitInfo_v2 Show;ServicePackages;1;1;-;-
+InsuranceCatalog ProductDetails Show;Insurance,OsagoSA,MPSBOL_OSAGO_INSURANCE_EVENT;1;1;-;-
+Welfare ComboInsuranceApplicationMB screen-calculate Show;Insurance;1;1;-;-
+Insurance ComboInsuranceApplicationMB screen-calculate Show;Insurance;1;1;-;-
+Welfare ComboInsuranceApplicationMB screen-finalStatusOk Show;Insurance;1;1;-;-
+Insurance ComboInsuranceApplicationMB screen-finalStatusOk Show;Insurance;1;1;-;-
+Restriction Arrest list Show;RestrictionArrest;1;1;-;-
+SberPayUE SberPayUEQRInterrupt PAY Result Process Screen TstReview Show;SberPayUE;1;1;-;-
+SberPayUE SberPayUEQRInterrupt PAY Result Process Screen Show;SberPayUE;1;1;-;-
+SberPayUE SberPayUEPayment PAY Result Process Screen TstReview Show;SberPayUE;1;1;-;-
+SberPayUE SberPayUEPayment PAY Result Process Screen Show;SberPayUE;1;1;-;-
+SPayUE SberPayUEQRInterrupt PAY Result Process Screen TstReview Show;SberPayUE;1;1;-;-
+SPayUE SberPayUEQRInterrupt PAY Result Process Screen Show;SberPayUE;1;1;-;-
+SPayUE SberPayUEPayment PAY Result Process Screen TstReview Show;SberPayUE;1;1;-;-
+SPayUE SberPayUEPayment PAY Result Process Screen Show;SberPayUE;1;1;-;-
+LoyaltyThreeAcceptTaskSuccessView;Loyalty;1;1;-;-
+Welfare OsagoInsSaleMainSbol screen-AsyncInsuranceOffers Show;Osago;1;1;-;-
+Insurance OsagoInsSaleMainSbol screen-AsyncInsuranceOffers Show;Osago;1;1;-;-
+Welfare OsagoInsSaleMainSbol screen-NoOffersFound Show;Osago;1;1;-;-
+Insurance OsagoInsSaleMainSbol screen-NoOffersFound Show;Osago;1;1;-;-
+Deposit Account Main Show;Savings;1;1;-;-
+Deposit Account Main Settings BottomSheet Click;Savings;1;1;-;-
+Deposit Account Main Settings BottomSheet Show;Savings;1;1;-;-
+Deposit Account Main Settings BottomSheet MoneyBoxes Select Click;Savings;1;1;-;-
+Deposit Account Main Settings BottomSheet Notifications Select Click;Savings;1;1;-;-
+Deposit Account Main Settings BottomSheet Rename Select Click;Savings;1;1;-;-
+Deposit Account Rename BottomSheet Show;Savings;1;1;-;-
+Deposit Account Main Settings BottomSheet Hide Select Click;Savings;1;1;-;-
+Deposit Account Main Settings BottomSheet Sharing Select Click;Savings;1;1;-;-
+POA Deposit Start Click;Savings;1;1;-;-
+POA Create StartScreen Show;Savings;1;1;-;-
+Deposit Account Main Settings BottomSheet Close Select Click;Savings;1;1;-;-
+Deposit Account Main Settings BottomSheet Close Click;Savings;1;1;-;-
+LifeStyle MainScreen Click;LifeStyle;1;1;-;-
+LifeStyle ScreenAll Click;LifeStyle;1;1;-;-
+Main WalletButton Click;Wallet;1;1;-;-
+Main WalletCard Click;Wallet;1;1;-;-
+Wallet Card Click;Wallet;1;1;-;-
+Marketplace Menu Tab Show;Ecosys;1;1;-;-
+Marketplace Menu Click;Ecosys,SharedFinances;1;1;-;-
+Marketplace Eco ScreenSbermarket Group Show;Ecosys;1;1;-;-
+Marketplace Eco ScreenSbermarket Item Show;Ecosys;1;1;-;-
+Marketplace Eco ScreenSbermarket Show;Ecosys;1;1;-;-
+Marketplace Eco ScreenMegaMarket Group Show;Ecosys;1;1;-;-
+Marketplace Eco ScreenMegaMarket Item Show;Ecosys;1;1;-;-
+Marketplace Eco ScreenMegaMarket Scroll Finish;Ecosys;1;1;-;-
+Marketplace Eco ScreenMegaMarket Show;Ecosys;1;1;-;-
+Marketplace ProductCard Show;Ecosys,MPSBOL_OSAGO_INSURANCE_EVENT;1;1;-;-
+Marketplace Menu Scroll Finish;Ecosys;1;1;-;-
+Marketplace Eco ScreenHealth Group Show;Ecosys;1;1;-;-
+Marketplace Eco ScreenHealth Item Show;Ecosys;1;1;-;-
+Marketplace Eco ScreenHealth Show;Ecosys;1;1;-;-
+Marketplace Eco ScreenHealth Surfing Start;Ecosys;1;1;-;-
+Marketplace Eco ScreenHealth Scroll Start;Ecosys;1;1;-;-
+SF ZeroScreen KidsCardButton Show;SharedFinances;1;1;-;-
+SF ZeroScreen AboutSharedFinancesButton Show;SharedFinances;1;1;-;-
+SF ZeroScreen Show;SharedFinances;1;1;-;-
+SF ZeroScreen KidsCardButton Click;SharedFinances;1;1;-;-
+Debit Card Order landing Show;SharedFinances;1;1;-;-
+Debit Card Order landing back Click;SharedFinances;1;1;-;-
+SF ZeroScreen AboutSharedSavingsButton Click;SharedFinances;1;1;-;-
+SF AboutSharedSavings Show;SharedFinances;1;1;-;-
+SF ZeroScreen AboutSharedFinancesButton Click;SharedFinances;1;1;-;-
+SF AboutSharedFinances Show;SharedFinances;1;1;-;-
+Main ExpensesWidget Click;ExpensesWidget;1;1;-;-
+RichFinanceAnalyze Widget Click;ExpensesWidget;1;1;-;-
+DigitalCredit CustomerLoanProcess CreditCapacity;CustomerLoanProcess;1;1;-;-
+Loans CustomerLoanProcess CreditCapacity;CustomerLoanProcess;1;1;-;-
+DigitalCredit CustomerLoanProcess History;CustomerLoanProcess;1;1;-;-
+Loans CustomerLoanProcess History;CustomerLoanProcess;1;1;-;-
+Deposit sbolDepositOpenFlowMobile Success Show;DepositOpen;1;1;-;-
+Welfare orderPensionPDS_v1 StatusSuccessOrderPaymentPDSAutoPayment Show;PaymentPDS;1;1;-;-
+Welfare orderPensionPDS_v1 StatusSuccessOrderPaymentPDS Show;PaymentPDS;1;1;-;-
+Restriction Arrest Details Reason Click;RestrictionArrest;1;1;-;-
+Restriction Arrest details Click;RestrictionArrest;1;1;-;-
+Restriction Arrest details Show;RestrictionArrest;1;1;-;-
+Restriction Arrest products Show;RestrictionArrest;1;1;-;-
+Restriction Arrest ProgressCase Click;RestrictionArrest;1;1;-;-
+Restriction Arrest Reason Show;RestrictionArrest;1;1;-;-
+Restriction Arrests list Show;RestrictionArrest;1;1;-;-
+LifeStyle ProductCard Button Click;LifeStyle;1;1;-;-
+Marketplace ProductCard Button Click;Ecosys;1;1;-;-
+LifeStyle ScreenOkko Item Show;LifeStyle;1;1;-;-
+LifeStyle ScreenZvuk Item Show;LifeStyle;1;1;-;-
+LifeStyle ScreenAfisha Item Show;LifeStyle;1;1;-;-
+LifeStyle ScreenSamokat Item Show;LifeStyle;1;1;-;-
+LifeStyle Gosuslugi Item Show;LifeStyle;1;1;-;-
+BasePayments Status Show;BasePayments,MPSBOL_IVR_TARIFFS_PAYMENTS_EVENT;1;1;-;-
+DigitalCredit omniLoanRequestCP selectLoanParams calcCP bundleInsuranceAvailable Show;CustomerLoanProcess;1;1;-;-
+Loans omniLoanRequestCP selectLoanParams calcCP bundleInsuranceAvailable Show;CustomerLoanProcess;1;1;-;-
+DigitalCredit selectLoanParams calcCP bundleInsuranceAvailable Show;CustomerLoanProcess;1;1;-;-
+DigitalCredit omniLoanRequestCP selectLoanParams calcCP constructorInsuranceAvailable Show;CustomerLoanProcess;1;1;-;-
+Loans omniLoanRequestCP selectLoanParams calcCP constructorInsuranceAvailable Show;CustomerLoanProcess;1;1;-;-
+DigitalCredit selectLoanParams calcCP constructorInsuranceAvailable Show;CustomerLoanProcess;1;1;-;-
+DigitalCredit omniLoanRequestCP selectLoanParams oneClick bundleInsuranceAvailable Show;CustomerLoanProcess;1;1;-;-
+Loans omniLoanRequestCP selectLoanParams oneClick bundleInsuranceAvailable Show;CustomerLoanProcess;1;1;-;-
+DigitalCredit selectLoanParams oneClick bundleInsuranceAvailable Show;CustomerLoanProcess;1;1;-;-
+DigitalCredit omniLoanRequestCP selectLoanParams oneClick constructorInsuranceAvailable Show;CustomerLoanProcess;1;1;-;-
+Loans omniLoanRequestCP selectLoanParams oneClick constructorInsuranceAvailable Show;CustomerLoanProcess;1;1;-;-
+DigitalCredit selectLoanParams oneClick constructorInsuranceAvailable Show;CustomerLoanProcess;1;1;-;-
+DigitalCredit omniLoanRequestCP selectLoanParams calcCP bundleInsuranceAvailable next Click;CustomerLoanProcess;1;1;-;-
+Loans omniLoanRequestCP selectLoanParams calcCP bundleInsuranceAvailable next Click;CustomerLoanProcess;1;1;-;-
+DigitalCredit selectLoanParams calcCP bundleInsuranceAvailable next Click;CustomerLoanProcess;1;1;-;-
+DigitalCredit omniLoanRequestCP selectLoanParams calcCP constructorInsuranceAvailable next Click;CustomerLoanProcess;1;1;-;-
+Loans omniLoanRequestCP selectLoanParams calcCP constructorInsuranceAvailable next Click;CustomerLoanProcess;1;1;-;-
+DigitalCredit selectLoanParams calcCP constructorInsuranceAvailable next Click;CustomerLoanProcess;1;1;-;-
+DigitalCredit omniLoanRequestCP selectLoanParams oneClick bundleInsuranceAvailable next Click;CustomerLoanProcess;1;1;-;-
+Loans omniLoanRequestCP selectLoanParams oneClick bundleInsuranceAvailable next Click;CustomerLoanProcess;1;1;-;-
+DigitalCredit selectLoanParams oneClick bundleInsuranceAvailable next Click;CustomerLoanProcess;1;1;-;-
+DigitalCredit omniLoanRequestCP selectLoanParams oneClick constructorInsuranceAvailable next Click;CustomerLoanProcess;1;1;-;-
+Loans omniLoanRequestCP selectLoanParams oneClick constructorInsuranceAvailable next Click;CustomerLoanProcess;1;1;-;-
+DigitalCredit selectLoanParams oneClick constructorInsuranceAvailable next Click;CustomerLoanProcess;1;1;-;-
+directConversion directConversion LoyaltyResultScreen Show;MPSBOL_LOYALTY_DASHBOARD_SHOW_EVENT;1;0;-;-
+InsContract Note Show;MPSBOL_IVR_INSURANCE_INVESTMENT_EVENT(mobile);1;0;-;-
+InsuranceContract CallButton Click;MPSBOL_IVR_INSURANCE_INVESTMENT_EVENT;1;0;-;-
+InsuranceContract Click;MPSBOL_IVR_INSURANCE_INVESTMENT_EVENT;1;0;-;-
+InsuranceContract Note Click;MPSBOL_IVR_INSURANCE_INVESTMENT_EVENT;1;0;-;-
+Loyalty directConversion LoyaltyResultScreen Show;MPSBOL_LOYALTY_DASHBOARD_SHOW_EVENT;1;0;-;-
+LoyaltyDashboardShow;MPSBOL_IVR_CARD_REISSUE_EVENT,MPSBOL_LOYALTY_DASHBOARD_SHOW_EVENT;1;0;-;-
+LoyaltyReverseConverterSuccessScreenShow;MPSBOL_LOYALTY_DASHBOARD_SHOW_EVENT;1;0;-;-
+LoyaltyReverseSuccessScreenShow;MPSBOL_LOYALTY_DASHBOARD_SHOW_EVENT;1;0;-;-
+Welfare Investment PIF Info DetailedInfo Call Click;MPSBOL_IVR_INSURANCE_INVESTMENT_EVENT;1;0;-;-
+Welfare NSZH Contract Details Phone Click;MPSBOL_IVR_INSURANCE_INVESTMENT_EVENT;1;0;-;-
+Welfare NSZH Contract Details Show;MPSBOL_IVR_INSURANCE_INVESTMENT_EVENT;1;0;-;-
+LoyaltyRegistrationSuccessShow;MPSBOL_LOYALTY_REG_SUCCESS_EVENT;1;1;-;-
+CHN MainPage Screen Show;MPSBOL_REPORT_PAY_STATUS_EVENT;1;1;-;-
+CHN BuyCRHEventSubscriptionWithSettings PayStatusScreenG Show;MPSBOL_REPORT_PAY_STATUS_EVENT;1;1;-;-
+CHR MainPage Screen Show;MPSBOL_REPORT_PAY_STATUS_EVENT;1;1;-;-
+CHR PaymentV2Flow ReportPayStatusGreen Show;MPSBOL_REPORT_PAY_STATUS_EVENT;1;1;-;-
+CHN BuyCRHEventSubscription PayStatusScreenG Show;MPSBOL_REPORT_PAY_STATUS_EVENT;1;1;-;-
+CHR PaymentFlow ReportPayStatusGreen Show;MPSBOL_REPORT_PAY_STATUS_EVENT;1;1;-;-
+Welfare orderPensionPDS_v1 cardOrderPaymentPDS Show;orderPensionPDS;1;1;-;-
+Welfare orderPensionPDS_v1 cardOrderPaymentPDS exit Click;orderPensionPDS;1;1;-;-
+Welfare orderPensionPDS_v1 calculatorOrderPaymentPDS Show;orderPensionPDS;1;1;-;-
+Welfare orderPensionPDS_v1 calculatorOrderPaymentPDS rollback Click;orderPensionPDS;1;1;-;-
+Welfare orderPensionPDS_v1 cardOrderPaymentPDS pensionTransfer Click;orderPensionPDS;1;1;-;-
+Welfare orderPensionPDS_v1 cardOrderPaymentPDS additionalFundingClick Click;orderPensionPDS;1;1;-;-
+Welfare PDSSmartCardV1 pdsCardDetailInfo Show;orderPensionPDS;1;1;-;-
+Welfare orderPensionPDS_v1 PaymentInfoOrderPaymentPDS Show;orderPensionPDS,PaymentPDS;1;1;-;-
+Welfare orderPensionPDS_v1 cardOrderPaymentPDS paymentInfo Click;orderPensionPDS;1;1;-;-
+Welfare orderPensionPDS_v1 cardOrderPaymentPDS taxDeduction Click;orderPensionPDS;1;1;-;-
+Welfare orderPensionPDS_v1 calculatorOrderPaymentPDS exampleGovSupport Click;orderPensionPDS;1;1;-;-
+Welfare PDSSmartCardV1 pdsCardDetailInfo accountInfo Click;orderPensionPDS;1;1;-;-
+Welfare PDSSmartCardV1 pdsCardDetailInfo action Click;orderPensionPDS;1;1;-;-
+Welfare PDSSmartCardV1 calculatorOrderPaymentPDS Show;orderPensionPDS;1;1;-;-
+Welfare PDSSmartCardV1 pdsCardDetailInfo Operation Click;orderPensionPDS;1;1;-;-
+Welfare orderPensionPDS_v1 cardOrderPaymentPDS documentsAndInfo Click;orderPensionPDS;1;1;-;-
+Welfare orderPensionPDS_v1 calculatorOrderPaymentPDS next Click;orderPensionPDS;1;1;-;-
+Welfare orderPensionPDS_v1 cardOrderPaymentPDS FAQ Click;orderPensionPDS;1;1;-;-
+Register GreetingScreen Show;GreetingScreen;1;1;-;-
+WardPersonNotification manageWardPersonNotification StatusScreenSuccessSKDetailHistoryMBK Show;WardPersonNotification;1;1;-;-
+Insurance ComboInsuranceApplicationMB screen-wowCalculate Show;Insurance;1;1;-;-
+Welfare ComboInsuranceApplicationMB screen-wowCalculate Show;Insurance;1;1;-;-
+ClientProfile DiffTariff Click;MPSBOL_IVR_TARIFFS_PAYMENTS_EVENT;1;0;-;-
+ClientProfile DiffTariffication Info Click;MPSBOL_IVR_TARIFFS_PAYMENTS_EVENT;1;0;-;-
+DiffTariffication coroutines error;MPSBOL_IVR_TARIFFS_PAYMENTS_EVENT;1;0;-;-
+DiffTariffication using coroutines;MPSBOL_IVR_TARIFFS_PAYMENTS_EVENT;1;0;-;-
+BasePayments Approve Click;MPSBOL_IVR_TARIFFS_PAYMENTS_EVENT;1;0;-;-
+BasePayments Approve Show;MPSBOL_IVR_TARIFFS_PAYMENTS_EVENT;1;0;-;-
+BasePayments Enter Click;MPSBOL_IVR_TARIFFS_PAYMENTS_EVENT;1;0;-;-
+BasePayments Enter Show;MPSBOL_IVR_TARIFFS_PAYMENTS_EVENT;1;0;-;-
+BasePayments GetReceipt Action Click;MPSBOL_IVR_TARIFFS_PAYMENTS_EVENT;1;0;-;-
+BasePayments Status GetReceipt Click;MPSBOL_IVR_TARIFFS_PAYMENTS_EVENT;1;0;-;-
+Dialogs Diff Tarif Click;MPSBOL_IVR_TARIFFS_PAYMENTS_EVENT;1;0;-;-
+DifferentiatedTariffs Transfer Info Click;MPSBOL_IVR_TARIFFS_PAYMENTS_EVENT;1;0;-;-
+DifferentiatedTariffs Dialogs Diff Tarif Info Click;MPSBOL_IVR_TARIFFS_PAYMENTS_EVENT;1;0;-;-
+GO2SBOL SETTLEMENT ApplicationStatusScreen Show;MPSBOL_LOAN_RESTRUCTURING_EVENT;1;1;-;-
+LoanRestructuring SETTLEMENT ApplicationStatusScreen Show;MPSBOL_LOAN_RESTRUCTURING_EVENT;1;1;-;-
+Auth BlockScreen ResetRegisterButton Click;MPSBOL_IVR_ACTION_WITH_REQUEST_EVENT;1;0;-;-
+Auth Forgot PIN? Tap;MPSBOL_IVR_ACTION_WITH_REQUEST_EVENT;1;0;-;-
+Auth One Wrong Pin Alert Show;MPSBOL_IVR_ACTION_WITH_REQUEST_EVENT;1;0;-;-
+Auth PinCodeScreen CantEnterButton Click;MPSBOL_IVR_ACTION_WITH_REQUEST_EVENT;1;0;-;-
+Auth PinCodeScreen UserBlocked;MPSBOL_IVR_ACTION_WITH_REQUEST_EVENT;1;0;-;-
+Auth Registration Show;MPSBOL_IVR_ACTION_WITH_REQUEST_EVENT;1;0;-;-
+Auth Wrong Pin Alert Show;MPSBOL_IVR_ACTION_WITH_REQUEST_EVENT;1;0;-;-
+Auth Wrong Pin Reset Click;MPSBOL_IVR_ACTION_WITH_REQUEST_EVENT;1;0;-;-
+Register FirstRegisterScreen Show;MPSBOL_IVR_ACTION_WITH_REQUEST_EVENT;1;0;-;-
+Brokerage CreateShortApplication ConfirmWaitingDocClaim Show;MPSBOL_BROKER_ACCOUNT_EVENT;1;1;-;-
+Brokerage CreateShortApplication ConfirmWaitingDocIiaClaim Show;MPSBOL_BROKER_ACCOUNT_EVENT;1;1;-;-
+Brokerage CreateShortApplication ConfirmSuccessDocClaim Show;MPSBOL_BROKER_ACCOUNT_EVENT;1;1;-;-
+Brokerage CreateShortApplication ConfirmSuccessDocIiaClaim Show;MPSBOL_BROKER_ACCOUNT_EVENT;1;1;-;-
+Brokerage CreateShortApplication Start Click;MPSBOL_BROKER_ACCOUNT_EVENT;1;1;-;-
+Insurance OsagoInsSaleMainSbol screen-AsyncInsuranceOffersSA Show;OsagoInsSaleMainSbol;1;1;-;-
+Insurance OsagoInsSaleMainSbol screen-finalStatusOk Show;OsagoInsSaleMainSbol;1;1;-;-
+Welfare OsagoInsSaleMainSbol screen-AsyncInsuranceOffersSA Show;OsagoInsSaleMainSbol;1;1;-;-
+Welfare OsagoInsSaleMainSbol screen-finalStatusOk Show;OsagoInsSaleMainSbol;1;1;-;-
+SE Project GeneralMenu MyClientsWidget Show;SEProject;1;1;-;-
+SE Project AddIncomeMulti ErrorScreen Show;SEProject;1;1;-;-
+SE Project AddIncomeMulti CreateReceiptErrorScreen Show;SEProject;1;1;-;-
+SE Project AddIncomeMulti TechBreak Show;SEProject;1;1;-;-
+SE Project ListIncome ErrorScreen Show;SEProject;1;1;-;-
+SE Project ListIncome TechBreak Show;SEProject;1;1;-;-
+SE Project ListIncome TechRejectScreen Show;SEProject;1;1;-;-
+SE Project Statistics ErrorScreen Show;SEProject;1;1;-;-
+SE Project CertDocuments ErrorScreen Show;SEProject;1;1;-;-
+SE Project CertDocuments TechBreak Show;SEProject;1;1;-;-
+SE Project Notifications ErrorScreen Show;SEProject;1;1;-;-
+SE Project Notifications TechBreak Show;SEProject;1;1;-;-
+SE Project Statistics Expenses CategorySempError Show;SEProject;1;1;-;-
+SE Project Invoice ErrorScreen Show;SEProject;1;1;-;-
+SE Project MyClients MyClientsErrorScreen Show;SEProject;1;1;-;-
+SE Project GeneralMenu IncomeInfo InfoSheet Click;SEProject;1;1;-;-
+InsuranceContract ContractDetail Show;Insurance;1;1;-;-
+InsuranceCatalog RootPage Show;Insurance;1;1;-;-
+InsuranceCatalog RootPage PersOffersWidget Show;Insurance;1;1;-;-
+„еталиЏродукта;MPSBOL_OSAGO_INSURANCE_EVENT;1;1;-;-
+Dialogs Chat Suggestion Was Selected;MPSBOL_IVR_UNBLOCK_CARD_EVENT;1;0;-;-
+AllTariffs Screen Show;MPSBOL_IVR_CC_SALES_TOOLS_EVENT;1;0;-;-
+AllTariffs DeepLink Opened;MPSBOL_IVR_CC_SALES_TOOLS_EVENT;1;0;-;-
+CreditCard Tariff AllTariffs Click;MPSBOL_IVR_CC_SALES_TOOLS_EVENT;1;0;-;-
+CreditCard Tariff Chat Click;MPSBOL_IVR_CC_SALES_TOOLS_EVENT;1;0;-;-
+CreditCard Tariff Segment Show;MPSBOL_IVR_CC_SALES_TOOLS_EVENT;1;0;-;-
+DebitCard Tariff AllTariffs Click;MPSBOL_IVR_CC_SALES_TOOLS_EVENT;1;0;-;-
+TariffDebitCard affiliated bank;MPSBOL_IVR_CC_SALES_TOOLS_EVENT;1;0;-;-
+TariffDebitCard Tariff chat begin;MPSBOL_IVR_CC_SALES_TOOLS_EVENT;1;0;-;-
+TariffDebitCard Tap on section;MPSBOL_IVR_CC_SALES_TOOLS_EVENT;1;0;-;-
+Cards Sbercard CurrentLevel Show;MPSBOL_IVR_CC_SALES_TOOLS_EVENT;1;0;-;-
+Cards Sbercard LevelCancel;MPSBOL_IVR_CC_SALES_TOOLS_EVENT;1;0;-;-
+Cards Sbercard Terms Click;MPSBOL_IVR_CC_SALES_TOOLS_EVENT;1;0;-;-
+Card GeneralScreen Click;MPSBOL_IVR_CARD_REISSUE_EVENT,MPSBOL_IVR_UNBLOCK_CARD_EVENT,MPSBOL_IVR_CC_SALES_TOOLS_EVENT;1;0;-;-
+Card Reissue Card Click;MPSBOL_IVR_CARD_REISSUE_EVENT;1;0;-;-
+Card GeneralScreen ReissueCard Click;MPSBOL_IVR_CARD_REISSUE_EVENT;1;0;-;-
+Card Reissue Deeplink Show;MPSBOL_IVR_CARD_REISSUE_EVENT;1;0;-;-
+Card Reissue Search CardChoice;MPSBOL_IVR_CARD_REISSUE_EVENT;1;0;-;-
+Card Reissue Deeplink Click;MPSBOL_IVR_CARD_REISSUE_EVENT;1;0;-;-
+Cards dcardReissue SetCardParams next Click;MPSBOL_IVR_CARD_REISSUE_EVENT;1;0;-;-
+Cards dcardReissue ConfirmRequest Show;MPSBOL_IVR_CARD_REISSUE_EVENT;1;0;-;-
+Cards dcardReissue ConfirmRequest back Click;MPSBOL_IVR_CARD_REISSUE_EVENT;1;0;-;-
+Card Reissue Search;MPSBOL_IVR_CARD_REISSUE_EVENT;1;0;-;-
+Cards dcardReissueHistoryDetails ShowSummary Show;MPSBOL_IVR_CARD_REISSUE_EVENT;1;0;-;-
+Cards dcardReissue UekPro100CardError Show;MPSBOL_IVR_CARD_REISSUE_EVENT;1;0;-;-
+Cards dcardReissue MomentumCardError Show;MPSBOL_IVR_CARD_REISSUE_EVENT;1;0;-;-
+Cards dcardReissue SetCardParams Show;MPSBOL_IVR_CARD_REISSUE_EVENT;1;0;-;-
+Cards dcardReissue OfferChangeCard next Click;MPSBOL_IVR_CARD_REISSUE_EVENT;1;0;-;-
+Cards dcardReissue SetCardParams newTariff Click;MPSBOL_IVR_CARD_REISSUE_EVENT;1;0;-;-
+Cards dcardReissue SystemError Show;MPSBOL_IVR_CARD_REISSUE_EVENT;1;0;-;-
+DigitalCredit Change Date Click;MPSBOL_IVR_DIGITALCREDIT_SERVICE_EVENT;1;0;-;-
+DigitalCredit confirmClientIb confirmParamsEarlyRepayment next Click;MPSBOL_IVR_DIGITALCREDIT_SERVICE_EVENT;1;0;-;-
+DigitalCredit confirmClientIb confirmParamsEarlyRepayment Show;MPSBOL_IVR_DIGITALCREDIT_SERVICE_EVENT;1;0;-;-
+DigitalCredit Details Back Click;MPSBOL_IVR_DIGITALCREDIT_SERVICE_EVENT;1;0;-;-
+DigitalCredit Early Repayment Click;MPSBOL_IVR_DIGITALCREDIT_SERVICE_EVENT;1;0;-;-
+DigitalCredit LoanDetails BackRequest;MPSBOL_IVR_DIGITALCREDIT_SERVICE_EVENT;1;0;-;-
+DigitalCredit LoanDetails One Credit Scroll Show;MPSBOL_IVR_DIGITALCREDIT_SERVICE_EVENT;1;0;-;-
+DigitalCredit LoanDetails One Credit Show;MPSBOL_IVR_DIGITALCREDIT_SERVICE_EVENT;1;0;-;-
+DigitalCredit LoanDetails Operations Show;MPSBOL_IVR_DIGITALCREDIT_SERVICE_EVENT;1;0;-;-
+DigitalCredit LoanDetails Total Show;MPSBOL_IVR_DIGITALCREDIT_SERVICE_EVENT;1;0;-;-
+DigitalCredit mbChangePaymentAccountFlow selectPaymentAccountList exit Click;MPSBOL_IVR_DIGITALCREDIT_SERVICE_EVENT;1;0;-;-
+DigitalCredit mbChangePaymentAccountFlow selectPaymentAccountList next Click;MPSBOL_IVR_DIGITALCREDIT_SERVICE_EVENT;1;0;-;-
+DigitalCredit mbChangePaymentAccountFlow selectPaymentAccountList Show;MPSBOL_IVR_DIGITALCREDIT_SERVICE_EVENT;1;0;-;-
+DigitalCredit mbChangePaymentDayFlow selectPaymentDay Show;MPSBOL_IVR_DIGITALCREDIT_SERVICE_EVENT;1;0;-;-
+DigitalCredit mbEarlyLoanRepayment successEarlyRepayment exit Click;MPSBOL_IVR_DIGITALCREDIT_SERVICE_EVENT;1;0;-;-
+DigitalCredit mbEarlyLoanRepayment successEarlyRepayment Show;MPSBOL_IVR_DIGITALCREDIT_SERVICE_EVENT;1;0;-;-
+DigitalCredit Operation AccountChange Start Click;MPSBOL_IVR_DIGITALCREDIT_SERVICE_EVENT;1;0;-;-
+DocOrder Product Screen StartButton Click;MPSBOL_IVR_DIGITALCREDIT_SERVICE_EVENT;1;0;-;-
+DocOrder Product Screen StartButton Show;MPSBOL_IVR_DIGITALCREDIT_SERVICE_EVENT;1;0;-;-
+DocOrder SelectDocOrderForm Exit Click;MPSBOL_IVR_DIGITALCREDIT_SERVICE_EVENT;1;0;-;-
+Loans History Tab Click;MPSBOL_IVR_DIGITALCREDIT_SERVICE_EVENT;1;0;-;-
+Loans Loan Tab Click;MPSBOL_IVR_DIGITALCREDIT_SERVICE_EVENT;1;0;-;-
+AbroadTransferXbCard sendTransferXbCard ExternalError Error Show;SelfEmployed;1;1;errorcode;mkp-00001,mkp-00015,mkp-00015
+AbroadTransferXbCard sendTransferXbCard transferSum Error Show;SelfEmployed;1;1;errorcode;mkp-00064,mkp-00065,mkp-00016,mkp-00077
+ClassicTransfers Result;SelfEmployed;1;1;failureparam;a,nm,other
+QpsTransfer info showInfo_failure Show;SelfEmployed;1;1;-;-
+QpsTransfer main Error Show;SelfEmployed;1;1;errorcode;msg-00000,msg-00001,msg-00050,msg-00051,msg-00129
+Transfer PartnerPhone TransferBpPhone Confirm Show;SelfEmployed;1;1;status;backerrornotfound,backerrortimeout,backerrortimeout
+Transfer PartnerPhone TransferBpPhone Start Show;SelfEmployed;1;1;status;efserror,noproduct,refused
+Transfer PartnerPhone TransferBpPhone Status Show;SelfEmployed;1;1;status;rejected,waiting
+TransfersAbroad ForeignBank sendFlow bankSelection Show;SelfEmployed;1;1;codeerror;client_identification_data
+TransfersAbroad ForeignBank sendFlow error Show;SelfEmployed;1;1;codeerror;client_identification_data
+UnitedTransfers error Show;SelfEmployed;1;1;errorcode;uts_send_client_checks_error,uts_send_internal_error,uts_send_no_resources_available_error
+UnitedTransfers requisitesInput Show;SelfEmployed;1;1;errorcode;uts_send_bank_sbp_msg_00054_error,uts_send_bank_sbp_msg_00051_error,uts_send_bank_sbp_msg_00001_error,uts_send_bank_sbp_msg_00000_error,uts_send_bank_sbp_msg_00050_error,uts_send_external_validation_error,uts_send_personal_limit_error
+UTSP2P TopBankList NotFound Show Error;SelfEmployed;1;1;-;-
+Welfare CreateOpenEndFundShare PifCard OpenCard BuyPif Click;MPSBOL_IVESTINSUR_EVENT;1;1;-;-
+Insurance MortgageInsuranceApplication EstateMortgageIns:costpolicy Show;InsuranceNew;1;1;-;-
+Insurance MortgageInsuranceApplication prolongEstateMortgageIns:costpolicy Show;InsuranceNew;1;1;-;-
+Welfare MortgageInsuranceApplication EstateMortgageIns:costpolicy Show;InsuranceNew;1;1;-;-
+Welfare MortgageInsuranceApplication prolongEstateMortgageIns:costpolicy Show;InsuranceNew;1;1;-;-
+Insurance MortgageInsuranceApplication EstateMortgageIns:confirm next Click;InsuranceNew;1;1;-;-
+Insurance MortgageInsuranceApplication prolongEstateMortgageIns:confirm next Click;InsuranceNew;1;1;-;-
+Welfare MortgageInsuranceApplication EstateMortgageIns:confirm next Click;InsuranceNew;1;1;-;-
+Welfare MortgageInsuranceApplication prolongEstateMortgageIns:confirm next Click;InsuranceNew;1;1;-;-
+Insurance MortgageInsuranceApplication LifeMortgageIns:costpolicy Show;InsuranceNew;1;1;-;-
+Insurance MortgageInsuranceApplication prolongLifeMortgageIns:costpolicy Show;InsuranceNew;1;1;-;-
+Welfare MortgageInsuranceApplication LifeMortgageIns:costpolicy Show;InsuranceNew;1;1;-;-
+Welfare MortgageInsuranceApplication prolongLifeMortgageIns:costpolicy Show;InsuranceNew;1;1;-;-
+Insurance MortgageInsuranceApplication LifeMortgageIns:confirm next Click;InsuranceNew;1;1;-;-
+Insurance MortgageInsuranceApplication prolongLifeMortgageIns:confirm next Click;InsuranceNew;1;1;-;-
+Welfare MortgageInsuranceApplication LifeMortgageIns:confirm next Click;InsuranceNew;1;1;-;-
+Welfare MortgageInsuranceApplication prolongLifeMortgageIns:confirm next Click;InsuranceNew;1;1;-;-
+IMA OmsEfsOpen StatusScreen Show;MetalSchet;1;1;-;-
+<p>IMA OmsEfsOpen InitScreen Show</p>;MetalSchet;1;1;-;-
+Auth Welcome Show;Welcome;1;1;-;-
+Welfare CreateOpenEndFundAccountV2 BuyPif StatusSuccess Show;MPSBOL_INVESTINSUR_EVENT;1;1;-;-
+LoyaltyThreeMyPrivilegesView;Loyalty;1;1;-;-
+LoyaltyThreeNextPrivilegesView;Loyalty;1;1;-;-
+LoyaltyThreeAcceptTaskFailView;Loyalty;1;1;-;-
+LoyaltyMainScreenMyPrivilegesShow;Loyalty;1;1;metricparam;category,selectcategory,error,accept15min,errorTechBreak
+LoyaltyHintBannerShow;Loyalty;1;1;metricparam;nogeo,nocard,fraud
+POA Create Success show;SharingInitiation;1;1;-;-
+Procuratory createBankProcuratory Success Show;SharingInitiation;1;1;-;-
+UniversalSharing universalSharingInitiation EXECUTED Show;SharingInitiation;1;1;product;sv,sv,sv
+Investments IliSigningSO AddFee StatusSuccess Show;IliSigningSO;1;1;-;-
+Investments IliSigningSO ChangeBA StatusSuccess Show;IliSigningSO;1;1;-;-
+Investments IliSigningSO ChangeUnits StatusSuccess Show;IliSigningSO;1;1;-;-
+Welfare IliSigningSO AddFee StatusSuccess Show;IliSigningSO;1;1;-;-
+Welfare IliSigningSO ChangeBA StatusSuccess Show;IliSigningSO;1;1;-;-
+Welfare IliSigningSO ChangeUnits StatusSuccess Show;IliSigningSO;1;1;-;-
+Car Loans CarLoanRequestSber ThankYou Show;CarLoanRequestSber;1;1;-;-
+Car Loans CarLoanRequestSber CalculatorV2 Show;CarLoanRequestSber;1;1;-;-
+Car Loans CarLoanRequestSber Calculator Show;CarLoanRequestSber;1;1;-;-
+Car Loans CarLoanRequestSber ThankYou Click;CarLoanRequestSber;1;1;-;-
+SberPrime subscriptionStatusClosePrimePlus InfoScreen Show;SberPrime;1;1;-;-
+SberPrime Hold Show;SberPrime;1;1;-;-
+SberPrime Hold Questionnare Show;SberPrime;1;1;-;-
+QrSBP QrSbpMain Result Success Screen Show;QrSBP;1;1;-;-
+Map SberSpasibo Categories List Apply Button Click;SberSpasibo;1;1;-;-
+LoyaltyThreeConfirmTaskClick;SberSpasibo;1;1;-;-
